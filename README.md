@@ -1,3 +1,5 @@
+[![CMake CI](https://github.com/TuncAhmet/q-mekf-kalman-filter-in-C/actions/workflows/cmake-multi-platform.yml/badge.svg)](https://github.com/TuncAhmet/q-mekf-kalman-filter-in-C/actions/workflows/cmake-multi-platform.yml)
+
 # Kalman Filter for 1U CubeSat ADCS
 
 A C implementation of a **Multiplicative Extended Kalman Filter (MEKF)** for attitude determination using gyroscope and magnetometer sensors.
@@ -9,6 +11,7 @@ A C implementation of a **Multiplicative Extended Kalman Filter (MEKF)** for att
 - **Two-sensor fusion** - Gyroscope (prediction) + Magnetometer (update)
 - **Embedded-friendly** - Pure C99, no dynamic allocation in filter core
 - **Comprehensive testing** - Unit tests and integration tests using Unity framework
+
 
 ## Project Structure
 
